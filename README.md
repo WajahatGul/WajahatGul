@@ -31,9 +31,9 @@ Computer Science student at Bahria University, Islamabad. I build AI-powered web
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.shion.dev/api?username=WajahatGul&theme=prussian&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![Stats](https://github-readme-stats.vercel.app/api?username=WajahatGul&theme=prussian&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![Streak](https://streak-stats.demolab.com/?user=WajahatGul&theme=prussian&hide_border=false)<br/>
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=WajahatGul&theme=prussian&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WajahatGul&theme=prussian&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
